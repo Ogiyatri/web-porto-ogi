@@ -28,7 +28,16 @@
       "experience": "year of exp."
     },
     "location": "South Jakarta, Indonesia",
-    "availability": "Open to new projects"
+    "availability": "Open to new projects",
+    "photos": {
+      "kemendagri": "Ministry of Home Affairs (Kemendagri)",
+      "portrait1": "Studio Portrait",
+      "portrait2": "Casual Portrait",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "expand": "View full photo",
+      "close": "Close full view"
+    }
   },
   "skills": {
     "title": "Tools I reach for",

@@ -28,7 +28,16 @@
       "experience": "tahun pengalaman"
     },
     "location": "Jakarta Selatan, Indonesia",
-    "availability": "Terbuka untuk proyek baru"
+    "availability": "Terbuka untuk proyek baru",
+    "photos": {
+      "kemendagri": "Kementerian Dalam Negeri RI",
+      "portrait1": "",
+      "portrait2": "",
+      "prev": "Foto sebelumnya",
+      "next": "Foto berikutnya",
+      "expand": "Perbesar foto",
+      "close": "Tutup tampilan penuh"
+    }
   },
   "skills": {
     "title": "Tools yang saya pakai",
